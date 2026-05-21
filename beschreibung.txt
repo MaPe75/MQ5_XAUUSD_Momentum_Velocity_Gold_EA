@@ -1,0 +1,7 @@
+﻿Why I’m glad I let my algo trade the Gold instead of doing it myself
+
+I wanted to share a quick chart of the Gold drop.Looking at this 30m chart, my human brain was screaming at me that Gold was oversold. If I were trading this manually, I probably would’ve sat on my hands or, worse, tried to catch a falling knife at one of those demand zones.I would’ve seen the price tanking and assumed a correction was mandatory.
+The Algo didn’t care.I built this specifically to ignore feelings about price levels. Here’s the basic logic of how it handled this move.**It doesn’t look for support or resistance. It measures momentum velocity. As long as that momentum is there, it looks for entries. It has a built-in volatility filter so it stays out of the dead sideways phases. It basically waits for the market to actually start moving before it even looks for a signal. No multi-timeframe noise. This was executed entirely on the 30m chart. This uses a very standard 1:3 Risk-to-Reward. The Stop Loss goes at the recent local high (for shorts), and it just targets that 1:3.
+Seeing it stack those sell entries during a vertical drop was a huge confidence builder for me. While I was worried about it being too low to sell, the algo just saw that the momentum hadn't decayed and the volatility filter was still green. It just executed the math while I was busy overthinking the zones.
+It’s a good reminder that an edge isn't just about the entry, it’s about having the discipline to stay with a move when it looks scary to a human.
+

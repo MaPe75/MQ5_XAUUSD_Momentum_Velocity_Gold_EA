@@ -1,0 +1,60 @@
+Exported by,ExportComments.com,,,,,,
+Source URL,https://www.reddit.com/r/algotrading/comments/1ry6bch/why_im_glad_i_let_my_algo_trade_the_gold_instead/?share_id=ja7DphVMgyArzexcPKPHB&utm_content=1&utm_medium=android_app&utm_name=androidcss&utm_source=share&utm_term=10,,,,,,
+Timezone,UTC,,,,,,
+,,,,,,,
+Some Comments may not appear here because of their privacy settings,,,,,,,
+,,,,,,,
+,,Author,Date,Score,Message,isPremium,(view source)
+1,,EcstaticTea8338,19.03.2026 17:55:46,1,Nice - agree with philosophy ,no,view comment
+2,,InternetLoveMachine,19.03.2026 18:53:28,4,How are you forecasting local bottoms?,no,view comment
+3,,v3ritas1989,19.03.2026 18:57:51,32,"Nice, can you tell us how it ""measures momentum velocity""   
+And especially some more information on that ""volatility filter"" that recognises ""sideways phases""? I have been trying lots of different things to recognise market phases in time. But nothing works as well as I want it to.",no,view comment
+4,,fapper-,19.03.2026 20:01:21,5,Same struggling with same thing,no,view comment
+5,,klippklar,19.03.2026 21:30:32,3,"I’m not entirely sure how it works on your end, but I’ve built something which I think is similar, tracking sweeping highs and lows. I´ve never quite finished it because I wanted to track all liquidity which ended up becoming overloaded, though I solved defining relative highs and lows without relying on fixed windows. Have you run into the same issue? I ended up solving it by applying a certain indicator on Heikin Ashi candles, and the result has been very satisfying. Happy to chat.",no,view comment
+6,,ApogeeSystems,19.03.2026 21:44:33,8,"Nice try... Citadel 
+[...]
+Why would they want that info?, it's too late for me to care and I need sleep, bye",no,view comment
+7,,Equivalent-Ticket-67,19.03.2026 22:50:33,2,"this is the whole point of automating. the algo doesnt care about ""oversold"" bc oversold is a human concept not a math one. momentum is momentum until it stops. the 1:3 RR with local high stops is clean and simple which is usually what works best. only thing id watch is how it handles the reversal when momentum finally does decay, bc stacking shorts into a drop works great until the snapback",no,view comment
+8,,Objective_Wishbone22,19.03.2026 23:30:54,1,Wouldn’t it be decreasing momentum velocity at the bottom? ,no,view comment
+9,,Ok-Chocolate-5084,20.03.2026 04:33:38,1,"Agreed with Philosophy.  
+Awesome to see it in action aswell.",no,view comment
+10,,1creeplycrepe,20.03.2026 10:11:40,1,yeah,no,view comment
+11,,Prabuddha-Peramuna,20.03.2026 12:00:53,1,"Thanks.Yes, The goal is to take the human fear out of the equation.",no,view comment
+12,,Prabuddha-Peramuna,20.03.2026 12:02:24,1,"Exactly. Simple and clean usually beats complex. Handling the decay is the trickiest part, but the volatility filter helps me stay flat once the move loses its velocity.",no,view comment
+13,,Prabuddha-Peramuna,20.03.2026 12:20:15,2,Yes i also had the same issue earlier.Clever move using Heikin Ashi to smooth out the noise ,no,view comment
+14,,klippklar,20.03.2026 12:34:22,1,"Thank you. It didn’t solve the issue of relative strength, if I remember correctly you still get both weak and strong trends without a way to distinguish them. I ended up using one or two less common indicators to address this (can’t recall which ones right now, but I can look it up). If you’re interested in collab, feel free to DM me.",no,view comment
+15,,Prabuddha-Peramuna,20.03.2026 12:37:09,1,Thanks,no,view comment
+16,,OkFarmer3779,20.03.2026 12:54:46,1,"This is exactly why momentum velocity beats support/resistance for algo entries. Your brain sees 'oversold' and wants to catch the knife, but the algo just measures speed and direction. The volatility filter for sideways phases is a nice touch too, most people overtrade the chop and give back all their gains.",no,view comment
+17,,fralandolfi,20.03.2026 14:18:54,1,Great idea,no,view comment
+18,,Jimqro,20.03.2026 15:16:04,1,"yeah this is exactly the edge tbh. not just the signal but actually sticking with it when it feels uncomfortable. humans always want to fade moves too early. thats why systematic setups work better long term, same idea i see when using alphanova or even looking at numerai style models.",no,view comment
+19,,-Lige,20.03.2026 20:58:43,1,Yeah that with a sliding window I’d guess. ,no,view comment
+20,,AlpsSad9849,20.03.2026 21:42:36,2,"Haha nice, believe it or not my bot does exact same things, ATR+ADX filtering i.e volatility+momentum and few more filters and it looks for entries, first short position this week was around 4950, so im also glad i let my algo do the job, well done ",no,view comment
+21,,AlpsSad9849,20.03.2026 21:50:38,0,"Most primitive way of finding tops and bottoms is with lookback periods, you look X candles before and Y candles after to calculate the top or bottom,
+
+If X amount of candles closed above the Yth candle, and the next X amount of candles closed above Yth candle, Y is the bottom and vice versa, if X amount of candles on the left and right of Yth candle closed below, Y is the top ",no,view comment
+22,,InternetLoveMachine,20.03.2026 21:59:22,2,"lol that strategy is leaking the future, it would not work in real time",no,view comment
+23,,AlpsSad9849,20.03.2026 22:02:06,1,"It detects past tops and bottoms formed, and i said its the most primitive way, if you try to detect if the bottom is now , the current candle, good luck, this method won't help, its used for other things ",no,view comment
+24,,AlpsSad9849,20.03.2026 22:03:39,0,"And btw it works in real time because one of my bots is using this approach to detect tops n bottoms, not to trade them but to detect and it does the job flawlessly, i know a guy that also uses this approach to trade double tops n bottoms ",no,view comment
+25,,melbkiwi,21.03.2026 02:33:11,2,"Good post, and I agree on removing emotion — but I think the takeaway might be a bit off.
+
+This isn’t really momentum vs support/resistance. You just caught a really clean expansion move. In those conditions, almost any trend system looks smart and entries feel like the edge.
+
+The real question is what happens after — when momentum starts to fade but volatility is still high. That’s where most systems give it all back, especially if they’re stacking into the move.
+
+Feels like everyone’s focused on entries here, but the harder part is knowing when to stop and when the regime has actually shifted.
+
+Catching the move is one thing —
+not giving it back is the real edge.",no,view comment
+26,,Gullible-Teaching125,21.03.2026 02:38:43,1,"Before adding more here, it's worth calculating exact sizing so the position doesn't get too heavy. StrongBuyAnalytics has a free Average Down Calculator and Position Size Calculator that make that part quick. [https://strongbuyanalytics.com](https://strongbuyanalytics.com)",no,view comment
+27,,nartuo1997,21.03.2026 04:02:02,1,How do you measure momentum velocity?,no,view comment
+28,,OkFarmer3779,21.03.2026 14:07:21,1,"this is exactly why I switched to full automation. gold dropped hard and every fiber of my brain said 'buy the dip' too early. the algo waited, followed the rules, shorted into strength. the hardest part isn't the code, it's trusting the system when your gut screams otherwise.",no,view comment
+29,,Prabuddha-Peramuna,22.03.2026 02:58:03,1,"100%. The code is the easy part, the real challenge is staying out of the way and letting the math do its thing.",no,view comment
+30,,Prabuddha-Peramuna,22.03.2026 02:59:40,2,"Agreed. The give back is the real test. That’s why I rely on the 1:3 RR to handle the exits, it keeps the math consistent even when the momentum starts to decay. Catching the move is only half the battle.",no,view comment
+31,,Prabuddha-Peramuna,22.03.2026 03:00:27,2,Nice catch!\\.Glad to see the math worked out for both of us. It’s a great feeling when you can just sit back and let the system do its thing. Well done!,no,view comment
+32,,Prabuddha-Peramuna,22.03.2026 03:01:11,1,"Yes. The uncomfortable trades are usually the most profitable ones. Humans always want to call the top, but the math doesn't care about too high or too low. That’s the real edge.",no,view comment
+33,,Prabuddha-Peramuna,22.03.2026 03:01:20,1,"Thank You
+
+",no,view comment
+34,,Prabuddha-Peramuna,22.03.2026 03:02:43,1,Thank You,no,view comment
+35,,Hamzehaq7,22.03.2026 05:28:30,1,"man, i feel that. it’s wild how emotions can totally mess with trading decisions. like, when gold was dropping, my gut would've been like ""this is a steal!"" but then boom, it keeps tanking. your algo sounds super solid tho—just cutting through the noise and sticking to a plan. sometimes i wonder if i should just build something like that too. gotta respect the math over the feels, especially in a volatile market. what’s the next target for gold in your algo?",no,view comment
+36,,MartinEdge42,22.03.2026 08:55:14,1,this is the whole point of automating. removing the emotional decision making is worth more than any alpha. i had the same experience with prediction market arbs - when i was doing it manually i'd hesitate on borderline edges and miss them. once i automated the scanning part through claw arbs and just focused on execution the consistency improved massively,no,view comment
